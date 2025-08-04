@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+cvcheck/
+
+# Jupyter Notebook checkpoints
+*.ipynb
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Logs and cache
+*.log
+*.sqlite3
+.cache/
+*.db
+
+# Pytest cache
+.pytest_cache/
+
+# Models & Data
+/data/
+*.pkl
+*.pt
+*.h5
+*.onnx
